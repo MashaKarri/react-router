@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-router/static/css/main.14bb208e.css",
+    "main.js": "/react-router/static/js/main.f374c15a.js",
+    "index.html": "/react-router/index.html",
+    "main.14bb208e.css.map": "/react-router/static/css/main.14bb208e.css.map",
+    "main.f374c15a.js.map": "/react-router/static/js/main.f374c15a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.14bb208e.css",
+    "static/js/main.f374c15a.js"
+  ]
+}
