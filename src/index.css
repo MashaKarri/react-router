@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: "Nunito", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  background-color: #000000;
+  padding: 20px;
+  display: flex;
+  gap: 25px;
+}
+
+header a {
+  color: white;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+header .active {
+  color: #81e4ff;
+  font-weight: 700;
+}
+
+header a:hover {
+  color: #81e4ff;
+}
+
+div {
+  padding: 20px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+li {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  transition: 0.2s;
+}
+
+li:hover {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+li p:first-child {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 10px;
+}
