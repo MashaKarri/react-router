@@ -6,19 +6,28 @@ import { ProductPage } from "./pages/Product.jsx";
 import { ProductDetail } from "./pages/ProductDetail.jsx";
 import { NotFound } from "./pages/NotFound.jsx";
 
+const StyledLink = styled(Link)`
+  color: red;
+
+  &:hover {
+    color: green;
+  }
+`;
+
 function App() {
   return (
     <>
       <header>
-        <NavLink to="/">home</NavLink>
-        <NavLink to="/about">about</NavLink>
-        <NavLink to="/products">products</NavLink>
+        <StyledLink to="/">home</StyledLink>
+        <StyledLink to="/about">about</StyledLink>
+        <StyledLink to="/products">products</StyledLink>
       </header>
 
       <div>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/about/ofe" element={<OfertaPage />} />
           <Route path="/products" element={<ProductPage />} />
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="*" element={<NotFound />} />
